@@ -293,7 +293,7 @@ function InteractiveProfileImage() {
         className="absolute inset-12 rounded-full overflow-hidden border-2 border-accent"
         style={{ z: 4, transformStyle: "preserve-3d", transform: "translateZ(20px)" }}
       >
-        <img src="/profile-image.png" alt="Profile" className="w-full h-full object-cover" />
+        <img src="/new-profile-image.jpg" alt="Profile" className="w-full h-full object-cover" />
       </motion.div>
 
       {/* Decorative elements */}
